@@ -1,3 +1,7 @@
+## 19th April 2021
+🎉 **v1.0 endpoints released into Production** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0)
+<br>Includes support for self-employment, UK property and foreign property
+
 ## 1 April 2021
 **🔧 Sandbox test data added for Foreign Property** `v1.0` `Available in Sandbox`
   * List All Businesses
