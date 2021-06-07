@@ -1,3 +1,6 @@
+## 28th May 2021
+🔧 Dependency updates & Play 28 migration - No functional changes.
+
 ## 19th April 2021
 🎉 **v1.0 endpoints released into Production** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0)
 <br>Includes support for self-employment, UK property and foreign property
