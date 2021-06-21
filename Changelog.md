@@ -1,3 +1,7 @@
+## 21st June 2021
+**:wrench: Adjusted Documentation for Endpoints**
+  * Added new text to the **businessId** field description to account for the change from **selfEmploymentId** to **businessId**
+
 ## 28th May 2021
 🔧 Dependency updates & Play 28 migration - No functional changes.
 
